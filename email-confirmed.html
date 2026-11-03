@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Email confirmed — GT7 Tuning Garage</title>
+<title>Email confirmed — Tuning Garage for GT7</title>
 <link rel="stylesheet" href="style.css">
 <style>
   form { display: grid; gap: 0.9rem; max-width: 22rem; margin: 1.25rem 0; }
@@ -22,10 +22,10 @@
 <!-- Sign-up confirmation (the default) -->
 <section id="confirmed">
 <h1>Email confirmed</h1>
-<p class="meta">GT7 Tuning Garage</p>
+<p class="meta">Tuning Garage for GT7</p>
 <p>Your email address is confirmed and your account is ready.</p>
 <h2>What to do next</h2>
-<p>Go back to the GT7 Tuning Garage app and sign in with the email and password you just created. You can close this page.</p>
+<p>Go back to the Tuning Garage for GT7 app and sign in with the email and password you just created. You can close this page.</p>
 <p><a href="gt7garage://">Open the app</a> (works if the app is installed on this device).</p>
 <p>If you didn't create this account, you can ignore this page — no further action is needed. Questions? See <a href="support.html">Support</a>.</p>
 </section>
@@ -33,7 +33,7 @@
 <!-- Password reset (shown only for a reset link) -->
 <section id="reset" hidden>
 <h1>Choose a new password</h1>
-<p class="meta">GT7 Tuning Garage</p>
+<p class="meta">Tuning Garage for GT7</p>
 <form id="reset-form" autocomplete="off">
   <label>New password
     <input type="password" id="pw1" minlength="6" required autocomplete="new-password">
@@ -48,13 +48,13 @@
 
 <section id="done" hidden>
 <h1>Password updated</h1>
-<p class="meta">GT7 Tuning Garage</p>
+<p class="meta">Tuning Garage for GT7</p>
 <p>Your password has been changed. Go back to the app and sign in with your new password. You can close this page.</p>
 </section>
 
 <section id="expired" hidden>
 <h1>This link has expired</h1>
-<p class="meta">GT7 Tuning Garage</p>
+<p class="meta">Tuning Garage for GT7</p>
 <p>The link is invalid or has already been used. Open the app and tap <strong>Forgot Password</strong> to get a new one. Questions? See <a href="support.html">Support</a>.</p>
 </section>
 
@@ -83,9 +83,9 @@
     ['confirmed', 'reset', 'done', 'expired'].forEach(function (s) {
       document.getElementById(s).hidden = s !== id;
     });
-    if (id === 'reset') document.title = 'Choose a new password \u2014 GT7 Tuning Garage';
-    if (id === 'done') document.title = 'Password updated \u2014 GT7 Tuning Garage';
-    if (id === 'expired') document.title = 'Link expired \u2014 GT7 Tuning Garage';
+    if (id === 'reset') document.title = 'Choose a new password \u2014 Tuning Garage for GT7';
+    if (id === 'done') document.title = 'Password updated \u2014 Tuning Garage for GT7';
+    if (id === 'expired') document.title = 'Link expired \u2014 Tuning Garage for GT7';
   }
 
   if (failed) { show('expired'); return; }
